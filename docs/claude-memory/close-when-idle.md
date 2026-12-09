@@ -25,3 +25,4 @@ metadata:
   2. `explorer.exe C:\Users\Public\Desktop\도깨비의세계.lnk` 로 바로가기를 연다. 바로가기의 대상은 `DKBI_Launcher.exe -gameCode=dkbi -env=Live` 다.
   - Square.exe 나 인자 없는 런처를 단독으로 실행하면 "런처를 바로 실행 할 수 없습니다" 오류가 나며 안 켜진다.
   - 2026-11-04 기준 이 서비스는 자동 실행으로 되돌려 둔 상태다. 다음 정리 때 수동으로 바꿔도 된다.
+- 2026-12-09: cleanup 규칙 3(3시간 넘은 자동화 끔)에서 `make_timed.py`·`make_episode.py`(베갯머리 사관 1시간 편, 3~5시간 걸림)는 8시간으로 예외. 백업 cleanup-leftovers.ps1.bak-20261209. 새로 오래 도는 작업을 만들면 이 규칙에 걸리는지 먼저 볼 것.
